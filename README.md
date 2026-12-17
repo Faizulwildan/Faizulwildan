@@ -5,13 +5,6 @@
 ## 🧑‍💻 About Me
 Halo! Saya **Faizul Wildan**, seorang pengembang perangkat lunak yang bersemangat dalam membangun solusi digital yang inovatif dan berdampak. Saya senang mempelajari teknologi baru, berkontribusi pada proyek open-source, dan memecahkan masalah kompleks dengan kode yang bersih dan efisien.
 
-- 🔭 Saya sedang bekerja pada: **[Sebutkan proyek utama Anda saat ini, misal: Aplikasi E-Commerce]**
-- 🌱 Saya sedang mempelajari: **[Sebutkan teknologi yang sedang dipelajari, misal: React, Go, atau Machine Learning]**
-- 👯 Saya terbuka untuk kolaborasi pada: **[Jenis proyek yang diminati, misal: Proyek Web3 atau Open Source]**
-- 💬 Tanya saya tentang: **[Keahlian Anda, misal: Web Development, System Design, atau UI/UX]**
-- 📫 Cara menghubungi saya: **[Alamat Email Anda]**
-- ⚡ Fakta unik: **[Misal: Saya suka ngopi sambil coding, atau hobi saya adalah fotografi]**
-
 ## 🛠️ Tech Stack & Tools
 <p align="left">
   <!-- Tambahkan atau hapus badge di bawah ini sesuai dengan keahlian Anda -->
@@ -37,7 +30,7 @@ Halo! Saya **Faizul Wildan**, seorang pengembang perangkat lunak yang bersemanga
 </p>
 
 ## 🚀 Current Focus
-- 🎯 Meningkatkan keahlian dalam **[Sebutkan bidang, misal: Cloud Computing / Backend Architecture]**
+- 🎯 Meningkatkan keahlian dalam **[Cloud Computing / Backend Architecture]**
 - 📝 Menulis artikel teknis atau dokumentasi open-source.
 - 🌍 Berkontribusi pada komunitas developer lokal.
 
